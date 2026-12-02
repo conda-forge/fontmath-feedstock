@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fontmath
-  version: 0.10.0
+  version: "0.11.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 7b0b39336d83d7fc03fb9dc3c662ef7d26b2c15355a34c643d1cfbd03f89fb74
+  sha256: 5d8bfc0e6e898fbf103f1b6c896dd090edf42de40138ee41feb5faddfdbf34d5
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
